@@ -1,0 +1,44 @@
+<idea-plugin>
+    <id>com.vscode.theme.dark.high.contrast</id>
+    <name>VSCode Dark High Contrast Theme</name>
+    <vendor email="support@yourcompany.com" url="https://github.com/yourusername/vscode-dark-high-contrast-theme">Your Name</vendor>
+
+    <description><![CDATA[
+    <p>VSCode Dark High Contrast Theme for IntelliJ Platform IDEs</p>
+    <p>This plugin brings Visual Studio Code's popular Dark High Contrast color theme to IntelliJ IDEA and all IntelliJ Platform-based IDEs.</p>
+    <br/>
+    <p><b>Features:</b></p>
+    <ul>
+      <li>Maximum contrast for enhanced readability</li>
+      <li>Pure black background with bright, vivid colors</li>
+      <li>Optimized for accessibility and low vision users</li>
+      <li>Comprehensive syntax highlighting across all languages</li>
+      <li>Consistent with VSCode's Dark High Contrast theme</li>
+    </ul>
+    <br/>
+    <p><b>Installation:</b></p>
+    <ol>
+      <li>Install the plugin from JetBrains Marketplace or manually</li>
+      <li>Go to Settings → Appearance & Behavior → Appearance</li>
+      <li>Select "VSCode Dark High Contrast" from the Theme dropdown</li>
+      <li>Click Apply and restart if needed</li>
+    </ol>
+    ]]></description>
+
+    <change-notes><![CDATA[
+    <h3>Version 1.0.0</h3>
+    <ul>
+      <li>Initial release</li>
+      <li>Complete VSCode Dark High Contrast theme implementation</li>
+      <li>Full syntax highlighting support</li>
+      <li>High contrast UI components</li>
+    </ul>
+    ]]></change-notes>
+
+    <!-- Product and plugin compatibility requirements -->
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <themeProvider id="com.vscode.theme.dark.high.contrast" path="/themes/vscode-dark-high-contrast.theme.json"/>
+    </extensions>
+</idea-plugin>
